@@ -55,8 +55,8 @@
     "esbuild": "^0.28.2",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
-    "playwright": "^1.66.0",
-    "prettier": "^3.10.2",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
     "prettier-plugin-astro": "^0.14.1",
     "serve": "^14.2.8"
   },
